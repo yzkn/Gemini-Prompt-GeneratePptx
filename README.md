@@ -1,0 +1,2 @@
+# Gemini-Prompt-GeneratePptx
+PowerPointスライド資料を生成するプロンプトを作成する
